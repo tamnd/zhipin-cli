@@ -1,0 +1,10 @@
+title       = "boss"
+baseURL     = "https://zhipin-cli.tamnd.com/"
+description = "BOSS Zhipin job search CLI"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/zhipin-cli"
